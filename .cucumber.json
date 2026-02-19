@@ -1,0 +1,6 @@
+{
+  "default": {
+    "steps": ["tests/step-definitions/**/*.js"],
+    "features": ["tests/features/**/*.feature"]
+  }
+}

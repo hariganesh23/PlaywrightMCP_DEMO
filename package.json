@@ -1,0 +1,20 @@
+{
+  "name": "playwrightmcp_demo",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {"test": "playwright test",
+    "test:cucumber": "cucumber-js",
+    "test:cucumber:dev": "cucumber-js --publish-quiet",
+    "test:cucumber:report": "cucumber-js --format json:test-results/cucumber-report.json"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@cucumber/cucumber": "^11.3.0",
+    "@cucumber/pretty-formatter": "^3.0.0",
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.2.1"
+  }
+}
